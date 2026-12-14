@@ -3,7 +3,7 @@
 **To:** Chief Financial Officer, Saher Distributors Limited
 **From:** Financial Reporting
 **Date:** 14 December 2026
-**Status:** Draft 7, for review
+**Status:** Draft 8, for review
 
 > Amounts are in Rs million. Where a figure is not available, this paper says so; it does not estimate it.
 
@@ -117,7 +117,7 @@ The 180 is profit on deposits and T-bills (140) plus dividends (40). They move b
 ### 4.3 Presentation and grouping
 
 - **Face of the statements or the notes.** The primary statements give a structured summary, and the notes give the material detail behind it [S1 IFRS 18.16–17, p. A1215]. Saher should show a separate line on the face only where it is needed for a useful summary, and otherwise disclose material items in the notes [S1 IFRS 18.B78, p. A1271]. In practice: the investing items get their own lines (section 5.1); smaller operating items, such as scrap sales and the vehicle gain, can be combined on the face and explained in a note.
-- **By function, with a nature note.** Saher presents expenses by function, which IFRS 18 still allows [S1 IFRS 18.78, p. A1231]. It must keep a separate cost of sales line [S1 IFRS 18.82(a), p. A1232] and disclose, in a single note, total depreciation, amortisation, employee benefits and inventory write-downs, with the amount in each line item [S1 IFRS 18.83, p. A1232]. It must also give a qualitative description of the nature of the expenses in each function line [S1 IFRS 18.82(b), p. A1232]. Saher's totals are depreciation 280, amortisation 20, employee benefits 1,150 and inventory write-downs 45. The available data does not give the split of depreciation or employee benefits between cost of sales, distribution and administrative expenses, so the line-by-line part of the note **cannot yet be prepared**.
+- **By function, with a nature note.** Saher presents expenses by function, which IFRS 18 still allows [S1 IFRS 18.78, p. A1231]. It must keep a separate cost of sales line [S1 IFRS 18.82(a), p. A1232] and disclose, in a single note, the totals of depreciation, amortisation, employee benefits, IAS 36 impairment losses and reversals, and inventory write-downs and reversals; the amount of each in every operating line item; and a list of any line items outside the operating category that also include such amounts [S1 IFRS 18.83, p. A1232]. It must also give a qualitative description of the nature of the expenses in each function line [S1 IFRS 18.82(b), p. A1232]. Saher's totals are depreciation 280, amortisation 20, employee benefits 1,150 and inventory write-downs 45; no IAS 36 impairments or reversals are reported. The available data does not give the split of depreciation or employee benefits between cost of sales, distribution and administrative expenses, so the line-by-line part of the note **cannot yet be prepared**.
 - **"Other income" must be split.** Today's 310 mixes four different items that now fall into two categories. IFRS 18 requires items to be grouped by shared characteristics and split when the detail is material [S1 IFRS 18.41–42, p. A1220], and allows "other" only when no more informative label exists [S1 IFRS 18.B25–B26, p. A1257].
 - **Associate share.** The share of profit of associates remains a required line item [S1 IFRS 18.75(a)(iii), p. A1228].
 
@@ -231,7 +231,7 @@ Finance costs (410) are unaffected: the same items are now in the financing cate
 2. **Speak to the lender before FY2028.** Get the term-loan EBITDA definition in writing. Seek an amendment that either (a) adopts the IFRS 18.118(b) subtotal, with the 4.0x threshold reviewed, or (b) fixes the pre-IFRS 18 definition for covenant purposes. Do this before the FY2027 annual report, so the restated comparative does not surprise the lender.
 3. **Switch investor EBITDA to Option A (1,965).** It is consistent with IFRS 18, avoids an audited MPM note, and matches the likely covenant basis. Explain the change in the next investor briefing with a bridge from 2,145.
 4. **Keep or drop Adjusted profit after tax (1,038.9 on FY2026 figures).** If kept, prepare the MPM note now, including the tax-effect method (section 5.5). If its value to investors is low, drop it.
-5. **Split "Other income" and "Other expenses"** using the categories in section 4.1, and build the IFRS 18.83 nature-of-expense note. This needs the split of depreciation and employee benefits by function line, which is not available today.
+5. **Split "Other income" and "Other expenses"** using the categories in section 4.1, and build the IFRS 18.83 nature-of-expense note. This needs the split of all five items by function line, and confirmation that no investing or financing line includes any of them, neither of which is available today.
 6. **Rebuild the cash flow statement template** to start from operating profit and move interest and dividends, and brief the board that operating cash flow will rise by about 220 on FY2026 figures with no change in cash.
 7. **Do not adopt early without confirmation.** IFRS 18 allows early adoption [S1 IFRS 18.C1, p. A1291]. Confirm with SECP or the auditors first. On the current timetable there is little benefit to early adoption.
 8. **Agree with the auditors early** whether bank deposits are cash equivalents (both lead to investing, but the disclosure differs).
