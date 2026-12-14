@@ -15,7 +15,7 @@
 
 IFRS 18 applies to annual periods beginning on or after 1 January 2027 [S1 IFRS 18.C1, p. A1291; S4]. Saher's FY2027 begins on 1 July 2026, before that date, so it is still an IAS 1 year. FY2028, beginning 1 July 2027, is the first IFRS 18 year. IFRS 18 is applied retrospectively, so FY2027 must be restated as the comparative [S1 IFRS 18.C2, p. A1291].
 
-SECP notified the standard after ICAP's Council approved the recommendation of its Accounting Standards Board in August 2025 [S5 pp. 162–163]. Early adoption is permitted by IFRS 18 but must be disclosed [S1 IFRS 18.C1, p. A1291]. The CFO has decided that Saher will not adopt early.
+SECP notified the standard after ICAP's Council approved the recommendation of its Accounting Standards Board in August 2025 [S5 pp. 162–163]. Early adoption is permitted by IFRS 18 but must be disclosed [S1 IFRS 18.C1, p. A1291]. Saher does not plan to adopt early; any change needs CFO approval after confirming the position with SECP and the auditors.
 
 ### 1.2 Timeline
 
@@ -31,7 +31,7 @@ SECP notified the standard after ICAP's Council approved the recommendation of i
 | 31 March 2028 | Q3 FY2028 quarter end | Due within 30 days, by 30 April 2028 [S6 s. 237(1), pp. 136–137] |
 | 30 June 2028 | FY2028 year end | First annual IFRS 18 financial statements, with restated FY2027 comparatives and the transition reconciliation |
 
-Section 237 is unchanged in SECP's consolidated text of the Act (updated to 18 August 2022), and SECP lists no later amendment Act [S6 pp. 136–137]. SECP's January 2026 concept paper proposes amendments to the Act [S9]; it is a proposal only. If enacted, review section 6.
+Section 237 is unchanged in SECP's consolidated text of the Act (updated to 18 August 2022), and SECP lists no later amendment Act [S6 pp. 136–137].
 
 ---
 
@@ -289,7 +289,7 @@ From FY2029, the reconciliations stop, and quarterly reports follow the headings
 | # | Task | Owner | Due | Done |
 |---|---|---|---|---|
 | | **Governance** | | | |
-| 1 | CFO approves this manual | CFO | Jan 2027 | ☐ |
+| 1 | CFO approves this manual and the "no early adoption" plan | CFO | Jan 2027 | ☐ |
 | 2 | Audit committee briefed on timetable, covenant and EBITDA decision | CFO | Feb 2027 | ☐ |
 | 3 | Auditors agree mapping, MPM approach and judgement areas | Financial Reporting | Mar 2027 | ☐ |
 | | **Data and systems** | | | |
@@ -350,6 +350,5 @@ From FY2029, the reconciliations stop, and quarterly reports follow the headings
 | S6 | The Companies Act, 2017, updated 18 August 2022 (section 237, pp. 136–137) | SECP | https://www.secp.gov.pk/document/the-companies-act-2017-updated-18-aug-2022/ |
 | S7 | IAS 1, as reproduced in Commission Regulation (EU) 2023/1803 | European Union | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R1803 |
 | S8 | Feedback Statement: IFRS 18 (background reading) | IASB, April 2024 | https://www.ifrs.org/content/dam/ifrs/project/primary-financial-statements/ifrs-standard/feedbackstatement-ifrs18-april2024.pdf |
-| S9 | Concept Paper on Proposed Amendments, Companies Act 2017 (dated 13 January 2026) | SECP | https://www.secp.gov.pk/document/concept-paper-proposed-amendments-in-companies-act-2017/ |
 
-**Open items for the finance team:** the line-by-function split of depreciation, amortisation and employee benefits; total operating cash flow and working-capital data; FY2027 figures; the loan agreement's EBITDA definition and any frozen-GAAP clause; the tax treatment of the vehicle gain; whether bank deposits are cash equivalents; and the outcome of SECP's 2026 concept paper on amending the Companies Act.
+**Open items for the finance team:** the line-by-function split of depreciation, amortisation and employee benefits; total operating cash flow and working-capital data; FY2027 figures; the loan agreement's EBITDA definition and any frozen-GAAP clause; the tax treatment of the vehicle gain; whether bank deposits are cash equivalents.
