@@ -55,25 +55,11 @@ IFRS 18 replaces IAS 1. Some IAS 1 requirements were replaced by new ones, some 
 
 ## 2. Applicability and status in Pakistan
 
-### 2.1 Who decides
+### 2.1 Adoption in Pakistan
 
-Under the Companies Act 2017, SECP has the power to notify accounting standards for all companies, including listed companies [S5 p. 1]. ICAP's Accounting Standards Board reviews each new standard, and ICAP's Council then recommends it to SECP for notification [S5 p. 9].
+Under the Companies Act 2017, SECP notifies accounting standards for all companies, including listed companies [S5 p. 1], on the recommendation of ICAP's Council [S5 p. 9]. For IFRS 18, ICAP's Accounting Standards Board consulted stakeholders in Karachi, Lahore and Islamabad, and ICAP's Council approved its recommendation in August 2025, with the standard recommended to SECP for adoption from 1 January 2027 [S6 pp. 162–163]. SECP then issued **S.R.O. 2444(I)/2025** dated 12 December 2025, under section 510 read with section 225(1) of the Companies Act 2017. It partly modifies S.R.O. 633(I)/2014 by replacing IAS 1 with IFRS 18 (and adding IFRS 19) for annual reporting periods beginning on or after 1 January 2027 [S4].
 
-### 2.2 ICAP's recommendation
-
-ICAP's Accounting Standards Board consulted stakeholders in Karachi, Lahore and Islamabad and recommended adoption of IFRS 18 from 1 January 2027. ICAP's Council approved the recommendation in August 2025, and the standard was recommended to SECP for adoption [S6 pp. 162–163].
-
-### 2.3 SECP's notification
-
-SECP's notifications page holds **S.R.O. 2444(I)/2025**, "Adoption of IFRS 18 and IFRS 19", uploaded on 18 December 2025. The notification, a single-page document [S4]:
-
-- is dated 12 December 2025 and issued under section 510 read with section 225(1) of the Companies Act 2017;
-- partly modifies S.R.O. 633(I)/2014 of 10 July 2014 by replacing IAS 1 with IFRS 18 (and adding IFRS 19);
-- applies to annual reporting periods beginning on or after 1 January 2027.
-
-**Open point.** As I read it, the S.R.O. does not say whether early application is allowed, although IFRS 18 itself permits it [S1 IFRS 18.C1, p. A1291].
-
-### 2.4 Effect for Saher
+### 2.2 Effect for Saher
 
 Saher is listed on the Pakistan Stock Exchange [S8 p. 5], so it must follow IFRS as notified by SECP. IFRS 18 is therefore mandatory for Saher from its first annual period beginning on or after 1 January 2027.
 
@@ -97,7 +83,7 @@ The year beginning 1 July 2026 starts **before** 1 January 2027, so FY2027 is st
 - **Retrospective application.** IFRS 18 is applied retrospectively under IAS 8, as if it had always applied, but the quantitative disclosure in IAS 8.28(f) is not required [S1 IFRS 18.C2, p. A1291; S2 p. 15].
 - **Reconciliation note.** In the FY2028 annual accounts, Saher must reconcile each line of the FY2027 statement of profit or loss between the restated IFRS 18 amounts and the amounts previously reported under IAS 1 [S1 IFRS 18.C3, p. A1291]. Section 5.2 shows this reconciliation using FY2026 figures.
 - **Quarterly reports.** In FY2028 each IAS 34 quarterly report must show the IFRS 18 headings and required subtotals [S1 IFRS 18.C4, p. A1291] and include reconciliations for the comparative quarters [S1 IFRS 18.C5, p. A1291]. So Saher also needs restated figures for **each quarter of FY2027**.
-- **Disclosure of early adoption.** If Saher adopted early, it would have to disclose that fact [S1 IFRS 18.C1, p. A1291]. Section 2.3 explains why early adoption should first be confirmed with SECP.
+- **Disclosure of early adoption.** If Saher adopted early, it would have to disclose that fact [S1 IFRS 18.C1, p. A1291]. Early adoption should first be confirmed with SECP or the auditors.
 
 The practical point: **the comparative year began on 1 July 2026**. Saher's ledgers should now be capturing data so that FY2027 can be restated by quarter.
 
@@ -109,19 +95,15 @@ The practical point: **the comparative year began on 1 July 2026**. Saher's ledg
 
 Every item of income and expense goes into one of five categories: operating, investing, financing, income taxes and discontinued operations [S1 IFRS 18.47, p. A1221]. The operating category is the residual: whatever is not in another category [S1 IFRS 18.52, p. A1223]. Saher is a distributor; it does not invest in assets or provide finance to customers as a main business activity [S1 IFRS 18.49, p. A1222], so the general rules below apply.
 
-| Saher item (FY2026) | Rs m | IFRS 18 category | Rule |
-|---|---|---|---|
-| Revenue, cost of sales, distribution, administrative | as presented | Operating | Residual [S1 IFRS 18.52, p. A1223] |
-| Scrap sales | 100 | Operating | Residual [S1 IFRS 18.52, p. A1223] |
-| Gain on disposal of delivery vehicles | 30 | Operating | PPE disposal gains are operating [S1 IFRS 18.B48(a) and B60(a), pp. A1262, A1267] |
-| WPPF and WWF | (70) | Operating (judgement) | Not income tax under IAS 12, so not in the income tax category [S1 IFRS 18.67, p. A1226]; residual [S1 IFRS 18.52, p. A1223] |
-| Exchange loss on foreign supplier payable | (25) | Operating | FX follows the item that caused it; payables to suppliers arise in operations [S1 IFRS 18.B65–B66, p. A1268] |
-| Profit on bank deposits and T-bills | 140 | **Investing** | Cash and cash equivalents, and assets that generate a return largely independently [S1 IFRS 18.53(b)–(c), B39 and B46(a), pp. A1223, A1260, A1262] |
-| Dividends from listed shares | 40 | **Investing** | Assets generating a return largely independently [S1 IFRS 18.53(c), 54 and B46(a), pp. A1223, A1262] |
-| Share of profit of associate | 75 | **Investing** | Equity-accounted associates [S1 IFRS 18.53(a), p. A1223] |
-| Interest on running finance and term loan | (350) | **Financing** | Interest on debt [S1 IFRS 18.59(a) and B52(a), pp. A1225, A1264] |
-| Interest on lease liabilities | (60) | **Financing** | Lease interest [S1 IFRS 18.B54(c), p. A1265] |
-| Taxation | (450) | Income taxes | [S1 IFRS 18.67, p. A1226] |
+Only the items below change position. Everything else (revenue, cost of sales, distribution and administrative expenses, scrap sales, the gain on vehicle disposals, WPPF and WWF, and the exchange loss on supplier payables) stays in the operating category, and taxation goes to the income taxes category [S1 IFRS 18.52 and 67, pp. A1223, A1226].
+
+| Saher item (FY2026) | Rs m | Today (IAS 1) | IFRS 18 category | Rule |
+|---|---|---|---|---|
+| Profit on bank deposits and T-bills | 140 | Other income, within operating profit | **Investing** | Cash and cash equivalents, and assets that generate a return largely independently [S1 IFRS 18.53(b)–(c), B39 and B46(a), pp. A1223, A1260, A1262] |
+| Dividends from listed shares | 40 | Other income, within operating profit | **Investing** | Assets generating a return largely independently [S1 IFRS 18.53(c), 54 and B46(a), pp. A1223, A1262] |
+| Share of profit of associate | 75 | After finance costs | **Investing** (above financing) | Equity-accounted associates [S1 IFRS 18.53(a), p. A1223] |
+| Interest on running finance and term loan | (350) | Finance costs | **Financing** | Interest on debt [S1 IFRS 18.59(a) and B52(a), pp. A1225, A1264] |
+| Interest on lease liabilities | (60) | Finance costs | **Financing** | Lease interest [S1 IFRS 18.B54(c), p. A1265] |
 
 ### 4.2 Numbers: the subtotals move
 
@@ -146,17 +128,15 @@ The 180 is profit on deposits and T-bills (140) plus dividends (40). They move b
 
 IFRS 18 made three changes to IAS 7 that affect Saher:
 
-1. The indirect method now starts from **operating profit or loss**, not profit before tax [S1 IAS 7.18(b), p. A1410; S2 p. 14].
+1. The indirect method now starts from **operating profit or loss** (1,665 for Saher), not profit before tax (1,510) [S1 IAS 7.18(b), p. A1410; S2 p. 14].
 2. For companies without a specified main business activity, **interest paid goes to financing**, and **interest and dividends received go to investing** [S1 IAS 7.31 and 34A, p. A1413].
-3. **Dividends paid go to financing** [S1 IAS 7.33A, p. A1413].
+3. **Dividends paid (300) go to financing**, as they do today [S1 IAS 7.33A, p. A1413].
 
 | Cash flow (FY2026) | Rs m | Today | Under amended IAS 7 |
 |---|---|---|---|
-| Starting point (indirect method) | | Profit before taxation 1,510 | Operating profit 1,665 |
 | Interest paid | (395) | Operating | **Financing** |
 | Interest received | 135 | Operating | **Investing** |
 | Dividends received | 40 | Operating | **Investing** |
-| Dividends paid | (300) | Financing | Financing (no change) |
 
 **Effect:** net cash from operating activities rises by **220** (395 − 135 − 40); investing cash flows rise by 175; financing cash flows fall by 395. Total cash movement does not change. The brief does not give Saher's total operating cash flow, so only the change can be shown.
 
@@ -213,12 +193,6 @@ Saher's EBITDA today is its own operating profit (1,845) plus depreciation and a
 
 **Option B: keep today's definition (2,145).** This measure is used in public communications and reflects management's view of performance, and it is not a para 118 subtotal, so it is an **MPM** [S1 IFRS 18.117–120, pp. A1243–A1244]. Saher would have to disclose, in one note, a description and why the measure is useful, how it is calculated, a reconciliation to the most directly comparable IFRS subtotal, and the tax and non-controlling-interest effects of each reconciling item [S1 IFRS 18.122–123, pp. A1244–A1245]. The reconciliation would be: operating profit 1,665 + D&A 300 + investment income 180 = 2,145.
 
-| | Option A | Option B |
-|---|---|---|
-| EBITDA | 1,965 | 2,145 |
-| MPM disclosures needed | No | Yes (audited note) |
-| Consistent with IFRS 18 "operating" meaning | Yes | No: includes investing income |
-
 ### 5.4 Loan covenant
 
 The covenant requires EBITDA of at least 4 times finance costs [S8 p. 6]. On FY2026 figures the minimum is 4 × 410 = **1,640**.
@@ -261,20 +235,18 @@ Finance costs (410) are unaffected: the same items are now in the financing cate
 4. **Keep or drop Adjusted profit after tax (1,038.9 on FY2026 figures).** If kept, prepare the MPM note now, including the tax-effect method (section 5.5). If its value to investors is low, drop it.
 5. **Split "Other income" and "Other expenses"** using the categories in section 4.1, and build the IFRS 18.83 nature-of-expense note. This needs the split of depreciation and employee benefits by function line, which is not available today.
 6. **Rebuild the cash flow statement template** to start from operating profit and move interest and dividends, and brief the board that operating cash flow will rise by about 220 on FY2026 figures with no change in cash.
-7. **Do not adopt early without confirmation.** IFRS 18 allows early adoption, but SECP's S.R.O. is silent on it as far as I could read. Confirm with SECP or the auditors first. On the current timetable there is little benefit to early adoption.
-8. **Agree the judgement areas with the auditors early**: WWF and WPPF as operating items, and whether bank deposits are cash equivalents (both lead to investing, but the disclosure differs).
+7. **Do not adopt early without confirmation.** IFRS 18 allows early adoption [S1 IFRS 18.C1, p. A1291]. Confirm with SECP or the auditors first. On the current timetable there is little benefit to early adoption.
+8. **Agree with the auditors early** whether bank deposits are cash equivalents (both lead to investing, but the disclosure differs).
 9. **Brief the audit committee** on the timetable, the covenant position and the EBITDA decision.
 
 ---
 
 ## 7. Items I could not verify
 
-1. **The S.R.O.'s Gazette reference and early application.** I read S.R.O. 2444(I)/2025 through SECP's website. I could not find a Gazette of Pakistan reference in it, or any statement on early application. Please check both in the PDF.
-2. **IAS 1 text.** The IASB's 2025 bound volume (S1) no longer contains IAS 1, because IFRS 18 supersedes it. Statements about what IAS 1 left undefined therefore rest on the IASB's project summary [S2 p. 2], not on IAS 1 itself.
-3. **Page numbers in S1.** IFRS 18 and IAS 7 paragraphs and pages were checked against the IASB's *IFRS Accounting Standards 2025, Part A* (annotated, issued at 1 January 2025). A later edition may paginate differently.
-4. **Tax effect of the vehicle gain.** As instructed, it uses the FY2026 effective rate (29.8%). The statutory rate on the gain is not in the brief.
-5. **Saher figures not in the brief:** the split of depreciation, amortisation and employee benefits by function line; total operating cash flow; FY2027 figures; the loan agreement's EBITDA definition and any frozen-GAAP clause; whether bank deposits are cash equivalents.
-6. **WWF classification.** Treating WWF as an operating expense rather than income tax is my judgement. I found no primary source that settles it for Pakistan's WWF.
+1. **IAS 1 text.** The IASB's 2025 bound volume (S1) no longer contains IAS 1, because IFRS 18 supersedes it. Statements about what IAS 1 left undefined therefore rest on the IASB's project summary [S2 p. 2], not on IAS 1 itself.
+2. **Page numbers in S1.** IFRS 18 and IAS 7 paragraphs and pages were checked against the IASB's *IFRS Accounting Standards 2025, Part A* (annotated, issued at 1 January 2025). A later edition may paginate differently.
+3. **Tax effect of the vehicle gain.** As instructed, it uses the FY2026 effective rate (29.8%). The statutory rate on the gain is not in the brief.
+4. **Saher figures not in the brief:** the split of depreciation, amortisation and employee benefits by function line; total operating cash flow; FY2027 figures; the loan agreement's EBITDA definition and any frozen-GAAP clause; whether bank deposits are cash equivalents.
 
 ---
 
