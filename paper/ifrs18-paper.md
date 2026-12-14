@@ -11,13 +11,9 @@
 
 ## Executive summary
 
-- IFRS 18 *Presentation and Disclosure in Financial Statements* replaces IAS 1. The IASB issued it in April 2024, effective for annual periods beginning on or after 1 January 2027 [S1 IFRS 18.C1, p. A1291; S2 p. 15].
-- In Pakistan, SECP notified IFRS 18 in place of IAS 1 by S.R.O. 2444(I)/2025 dated 12 December 2025, for annual periods beginning on or after 1 January 2027 [S4].
-- For Saher (30 June year end) the first IFRS 18 year is **FY2028 (1 July 2027 – 30 June 2028)**. The comparative year **FY2027 (1 July 2026 – 30 June 2027)** must be restated, and that year is already running.
-- Profit before tax and profit for the year do not change. What changes is the label "operating profit": on the FY2026 figures it falls from **1,845 to 1,665**, because 180 of investment income moves to the investing category.
-- If Saher keeps its current EBITDA (2,145), it becomes a management-defined performance measure (MPM) with audited note disclosures. If it switches to the IFRS 18 subtotal "operating profit before depreciation, amortisation and impairments", EBITDA falls to **1,965**, and covenant cover falls from **5.23x to 4.79x** against a 4.0x minimum.
-- In the cash flow statement, operating cash flow **rises by 220** because interest paid moves to financing and interest and dividends received move to investing.
-- The key action is to settle the loan agreement's EBITDA definition with the lender before FY2028 reporting begins.
+- **Timing.** SECP has replaced IAS 1 with IFRS 18 for annual periods beginning on or after 1 January 2027 [S4]. For Saher the first IFRS 18 year is **FY2028 (1 July 2027 – 30 June 2028)**, and the comparative **FY2027 (1 July 2026 – 30 June 2027)**, already running, must be restated.
+- **Numbers.** Profit is unchanged, but on FY2026 figures operating profit falls from **1,845 to 1,665**, EBITDA on the IFRS 18 basis falls from 2,145 to **1,965**, covenant cover falls from **5.23x to 4.79x** (minimum 4.0x), and operating cash flow rises by **220**.
+- **Action.** Settle the loan agreement's EBITDA definition with the lender before FY2028 reporting begins.
 
 ---
 
@@ -211,7 +207,7 @@ Finance costs (410) are unaffected: the same items are now in the financing cate
 
 ### 5.5 Investor briefings
 
-- **Operating profit.** Investors will see 1,665 instead of 1,845 for the same underlying business. The briefing should explain that the fall is presentation only.
+- **Operating profit and comparability.** Investors will see 1,665 instead of 1,845 for the same business; the briefing should explain that the fall is presentation only. Any MPM note must also state that MPMs may not be comparable with similarly labelled measures of other companies [S1 IFRS 18.122, p. A1244].
 - **EBITDA.** See section 5.3. Under Option B it becomes an audited MPM.
 - **Adjusted profit after tax.** This is profit for the year excluding the gain on disposal of vehicles, net of tax [S8 p. 6]. It is used publicly and is not a para 118 subtotal, so it is an **MPM** [S1 IFRS 18.117, p. A1243]. Saher must reconcile it to the most directly comparable subtotal (profit for the year), show the tax effect of each reconciling item, and describe how that tax effect was worked out [S1 IFRS 18.123(c)–(e), pp. A1244–A1245]. IFRS 18 allows the tax effect to be based on a reasonable pro rata allocation of the entity's tax [S1 IFRS 18.B141(b), p. A1290]. Using Saher's FY2026 tax charge, the rate is 450 ÷ 1,510 = 29.8%:
 
@@ -222,8 +218,7 @@ Finance costs (410) are unaffected: the same items are now in the financing cate
 | Add: tax effect of the gain (30 × 29.8%) | 8.9 |
 | **Adjusted profit after tax** | **1,038.9** |
 
-  The 29.8% is the FY2026 effective rate, applied as instructed. If the statutory rate on the gain differs, the tax effect should be recalculated under B141(a).
-- **Comparability warning.** The MPM note must state that MPMs are not necessarily comparable with similarly labelled measures used by other companies [S1 IFRS 18.122, p. A1244].
+  If the statutory rate on the gain differs from 29.8%, the tax effect should be recalculated under B141(a).
 
 ---
 
@@ -243,10 +238,10 @@ Finance costs (410) are unaffected: the same items are now in the financing cate
 
 ## 7. Items I could not verify
 
-1. **IAS 1 text.** The IASB's 2025 bound volume (S1) no longer contains IAS 1, because IFRS 18 supersedes it. Statements about what IAS 1 left undefined therefore rest on the IASB's project summary [S2 p. 2], not on IAS 1 itself.
-2. **Page numbers in S1.** IFRS 18 and IAS 7 paragraphs and pages were checked against the IASB's *IFRS Accounting Standards 2025, Part A* (annotated, issued at 1 January 2025). A later edition may paginate differently.
-3. **Tax effect of the vehicle gain.** As instructed, it uses the FY2026 effective rate (29.8%). The statutory rate on the gain is not in the brief.
-4. **Saher figures not in the brief:** the split of depreciation, amortisation and employee benefits by function line; total operating cash flow; FY2027 figures; the loan agreement's EBITDA definition and any frozen-GAAP clause; whether bank deposits are cash equivalents.
+1. **IAS 1 text:** not in the 2025 IASB volume (S1), so statements about IAS 1 rest on the IASB project summary [S2 p. 2].
+2. **S1 page numbers:** checked against the 2025 Part A edition only; later editions may differ.
+3. **Tax rate on the vehicle gain:** not in the brief; the FY2026 effective rate (29.8%) is used.
+4. **Saher data not in the brief:** expense split by function line, total operating cash flow, FY2027 figures, the loan's EBITDA definition and any frozen-GAAP clause, and whether bank deposits are cash equivalents.
 
 ---
 
